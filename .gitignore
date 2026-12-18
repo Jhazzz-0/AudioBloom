@@ -1,0 +1,45 @@
+# Python environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test, type-checker, and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.cache/
+.tox/
+.coverage
+coverage.xml
+htmlcov/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Private credentials and local configuration
+.env
+.env.*
+!.env.example
+.aws/
+.ssh/
+*.pem
+*.key
+
+# Editor settings
+.idea/
+.vscode/
+
+# Runtime screenshots and capture output
+/screenshots/
+captures/
+.captures/
+
+# Operating system files and logs
+.DS_Store
+Thumbs.db
+*.log
